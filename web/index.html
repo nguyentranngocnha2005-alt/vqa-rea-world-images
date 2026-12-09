@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo VQA Tren Anh Thuc Te — Nguyen Tran Ngoc Nha</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f6fb; margin: 0; color: #1e293b; }
+    header { background: linear-gradient(135deg, #0f2c59, #1d4ed8); color: #fff; padding: 24px 32px; }
+    header h1 { margin: 0 0 6px; font-size: 22px; }
+    header p { margin: 0; opacity: 0.9; font-size: 14px; }
+    .container { max-width: 1050px; margin: 24px auto; padding: 0 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .card { background: #fff; border-radius: 10px; padding: 18px; box-shadow: 0 2px 8px rgba(15,23,42,0.06); }
+    .stat-num { font-size: 24px; font-weight: bold; color: #1d4ed8; margin: 6px 0; }
+    .row { display: flex; gap: 18px; flex-wrap: wrap; }
+    .col { flex: 1 1 420px; }
+    select { padding: 10px 12px; border-radius: 7px; border: 1px solid #cbd5e1; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; }
+    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px; text-align: left; }
+    th { background: #f8fafc; color: #0f172a; }
+    .badge { display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 12px; background: #dbeafe; color: #1e40af; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ỨNG DỤNG MÔ HÌNH HỌC MÁY TRONG TRẢ LỜI CÂU HỎI TRỰC QUAN (VQA)</h1>
+    <p>Sinh viên: Nguyễn Trần Ngọc Nhã — Lớp Sư phạm Tin học K46 (MSSV: 4651130074) | GVHD: TS. Lê Quang Hùng</p>
+  </header>
+  <div class="container">
+    <div class="grid-4">
+      <div class="card"><div>TỔNG CẶP QA</div><div class="stat-num">12.468</div><div>Trên 1.449 ảnh thực tế</div></div>
+      <div class="card"><div>TẬP HUẤN LUYỆN</div><div class="stat-num">6.795</div><div>data_train.csv (54,5%)</div></div>
+      <div class="card"><div>TẬP KIỂM THỬ</div><div class="stat-num">5.673</div><div>data_eval.csv (45,5%)</div></div>
+      <div class="card"><div>MÔ HÌNH TỐT NHẤT</div><div class="stat-num">30,16%</div><div>Cross-Attention (251 lớp)</div></div>
+    </div>
+    <div class="card" style="margin-bottom:20px;">
+      <h3>1. Mô phỏng suy luận VQA trên mẫu kiểm thử</h3>
+      <div class="row">
+        <div class="col">
+          <label><b>Chọn mẫu câu hỏi (từ data_eval.csv):</b></label><br/><br/>
+          <select id="sampleSelect" style="width:100%;" onchange="runDemo()">
+            <option value="0">[image1] what is on the left side of the white oven on the floor and on right side of the blue armchair?</option>
+            <option value="1">[image1] what is on the left side of the fire extinguisher and on the right side of the chair?</option>
+            <option value="2">[image1] what is between the two white and black garbage bins?</option>
+            <option value="3">[image1] how many objects are between the fire extinguisher and the white oven on the floor?</option>
+            <option value="4">[image2] what is under the pan?</option>
+          </select><br/><br/>
+          <label><b>Chọn mô hình:</b></label><br/><br/>
+          <select id="modelSelect" style="width:100%;" onchange="runDemo()">
+            <option value="dl">Deep Learning (Cross-Attention)</option>
+            <option value="svm">Support Vector Machine (SVM)</option>
+            <option value="rf">Random Forest</option>
+            <option value="nb">Naïve Bayes</option>
+          </select>
+        </div>
+        <div class="col" style="background:#f8fafc; padding:16px; border-radius:8px; border-left:4px solid #1d4ed8;">
+          <div>Nhóm câu hỏi: <span id="qGroup" class="badge">Spatial</span></div>
+          <p><b>Đáp án chuẩn:</b> <span id="gtAns" style="color:#0f766e; font-weight:bold;">garbage_bin</span></p>
+          <p><b>Nhãn dự đoán:</b> <span id="predAns" style="color:#1d4ed8; font-weight:bold; font-size:18px;">garbage_bin</span></p>
+          <p id="noteText" style="font-size:13px; color:#475569;"></p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>2. Bảng đối sánh hiệu năng thực nghiệm trên tập kiểm thử (5.673 mẫu)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Mô hình</th><th>Accuracy (%)</th><th>Precision (%)</th><th>Recall (%)</th>
+            <th>F1-score (%)</th><th>Spatial (%)</th><th>Object ID (%)</th><th>Counting (%)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Naïve Bayes</td><td>27,59%</td><td>21,89%</td><td>27,59%</td><td>18,71%</td><td>17,56%</td><td>37,54%</td><td>38,19%</td></tr>
+          <tr><td>SVM (LinearSVC)</td><td>28,75%</td><td>25,02%</td><td>28,75%</td><td>25,80%</td><td>18,49%</td><td>42,68%</td><td>33,56%</td></tr>
+          <tr><td>Random Forest</td><td>26,86%</td><td>22,48%</td><td>26,86%</td><td>20,07%</td><td>18,61%</td><td>37,02%</td><td>33,33%</td></tr>
+          <tr><td><b>Deep Learning (Cross-Attention)</b></td><td><b>30,16%</b></td><td><b>25,46%</b></td><td><b>30,16%</b></td><td><b>25,45%</b></td><td><b>20,29%</b></td><td><b>44,18%</b></td><td><b>34,35%</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script>
+    const samples = [
+      { group: "Spatial", gt: "garbage_bin", preds: { dl: "garbage_bin", svm: "table", rf: "chair", nb: "chair" } },
+      { group: "Spatial", gt: "table", preds: { dl: "table", svm: "table", rf: "chair", nb: "table" } },
+      { group: "Spatial", gt: "chair", preds: { dl: "chair", svm: "chair", rf: "chair", nb: "table" } },
+      { group: "Counting", gt: "3", preds: { dl: "2", svm: "2", rf: "2", nb: "2" } },
+      { group: "Spatial", gt: "oven", preds: { dl: "oven", svm: "table", rf: "table", nb: "table" } }
+    ];
+    function runDemo() {
+      const idx = document.getElementById("sampleSelect").value;
+      const m = document.getElementById("modelSelect").value;
+      const item = samples[idx];
+      document.getElementById("qGroup").innerText = item.group;
+      document.getElementById("gtAns").innerText = item.gt;
+      document.getElementById("predAns").innerText = item.preds[m];
+      document.getElementById("noteText").innerText =
+        item.preds[m] === item.gt
+          ? "Trạng thái: Dự đoán khớp với nhãn chuẩn trên tập kiểm thử."
+          : "Trạng thái: Lệch nhãn chuẩn.";
+    }
+    runDemo();
+  </script>
+</body>
+</html>
