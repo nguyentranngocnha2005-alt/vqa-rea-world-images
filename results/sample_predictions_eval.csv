@@ -1,0 +1,201 @@
+﻿image_id,question,q_group,answer,Pred_Naive Bayes,Pred_SVM (LinearSVC),Pred_Random Forest,Pred_Deep Learning (Cross-Attention)
+image1,what is on the left side of the white oven on the floor and on right side of the blue armchair,Spatial,garbage_bin,<other>,bag,<other>,<other>
+image1,what is on the left side of the fire extinguisher and on the right side of the chair,Spatial,table,<other>,telephone,<other>,ornamental_plant
+image1,what is between the the two white and black garbage bins,Spatial,chair,<other>,<other>,<other>,<other>
+image1,how many objects are between the fire extinguisher and the white oven on the floor,Counting,3,1,1,3,3
+image1,what is the largest object in this picture,Superlative,washing_machine,table,<other>,<other>,table
+image2,how many plastic bottles are between the white fridge and the oven,Counting,5,3,3,3,3
+image2,what is under the white cabinet on the right side of the oven and and on the left side of the fridge,Spatial,sink,<other>,<other>,<other>,garbage_bin
+image2,what is on the left side of the white sink and under the cabinet,Spatial,microwave,<other>,garbage_bin,<other>,garbage_bin
+image2,how many white objects in this picture,Counting,9,1,1,3,1
+image2,what is under the pan,Spatial,oven,garbage_bin,garbage_bin,<other>,garbage_bin
+image9,what color is the red object in front of the wall on the left side of the desk,Spatial,paper_tray,<other>,<other>,blue,red
+image9,what is above the desk in fornt of the scissor,Spatial,hole_puncher,<other>,<other>,<other>,<other>
+image9,what is the largest blue object in this picture,Color,garbage_bin,table,<other>,<other>,table
+image9,what is on the wall on the left side of the door above the desk,Spatial,framed_certificate,<other>,<other>,clock,<other>
+image14,what is in fornt of the window on the left side of the fan coil on the right side of the wall,Spatial,ornamental_plant,<other>,lamp_shade,<other>,<other>
+image14,what color is the ornamental plant in fornt of the fan coil but not close to sofa,Color,red,white,black,purple,blue
+image14,what the largest light green object in this picture,Color,sofa,table,<other>,<other>,table
+image14,what is in fornt of the white wall below the colorful picture but not close to window,Spatial,sofa,<other>,<other>,sofa,<other>
+image14,how many ornamental plants are in this picture,Counting,3,3,3,1,2
+image15,what is the red object on the wall on the left side of the corridor,Spatial,fire_extinguisher,<other>,<other>,<other>,lamp
+image15,what is on the wall on the left side of the door and on the right side of the picture,Spatial,fire_alarm,<other>,telephone,<other>,<other>
+image15,what color is the door on the right side of the corridor,Spatial,brown,<other>,blue,white,brown
+image15,how many ceiling lamps are on in the corridor,Counting,1,2,1,1,3
+image16,what is the smallest black object on the table below the bookshelf,Spatial,tape_dispenser,<other>,book,<other>,television
+image16,what is the white object on the table on the right side of the wall below the bookshelf,Spatial,printer,<other>,microwave,<other>,<other>
+image16,what is in front of the wall on the left side of the picture,Spatial,ladder,table,television,<other>,chair
+image16,what color is the table below the printer but not below the tape dispenser or paper tray,Spatial,brown,<other>,<other>,white,<other>
+image17,what is on the right side of the brown table and on the left side of the door frame in fornt of the wall,Spatial,ladder,<other>,telephone,<other>,<other>
+image17,what is the brown object above the file cabinet,Spatial,bookshelf,mirror,mirror,mirror,mirror
+image18,what is on the right side of the ladder,Spatial,door_way,<other>,chair,<other>,<other>
+image18,how many ladders are in this picture,Counting,1,1,1,2,1
+image21,what is on right side of the door way and on the left side of the armchair in frot of the wall,Spatial,water_dispenser,<other>,<other>,<other>,chair
+image21,what is on the right side of the blue water carboy and on the left side of the black cables,Spatial,telephone_cord,<other>,cup,<other>,<other>
+image21,what is on the table on the right side of the armchair in fornt of the wall,Spatial,hand_sanitizer_dispenser,<other>,<other>,<other>,flower_pot
+image21,what is the largest blue object in this picture,Color,water_carboy,table,<other>,<other>,table
+image28,what color is the garbage bin in front of the white board on the floor,Spatial,blue,<other>,<other>,purple,blue
+image28,how many ceiling lamps are off in this picture,Counting,2,2,1,2,2
+image28,what is the black object on the right side of the flipped table,Spatial,chair,<other>,monitor,<other>,chair
+image28,what is the largest white object in this picture,Color,whiteboard,table,<other>,<other>,<other>
+image30,what is the blue object on the left side electrical outlet behind the computer case,Spatial,water_carboy,<other>,garbage_bin,<other>,cup
+image30,how many black objects are on the desk,Counting,3,1,1,2,1
+image30,how many red objects are on the wall,Counting,1,1,1,2,3
+image33,what are the small objects below the whiteboard,Spatial,"whiteboard_eraser, whiteboard_marker",<other>,<other>,<other>,<other>
+image33,what colors are the writings on the whiteboard,Color,"red, black",<other>,<other>,<other>,<other>
+image33,how many chairs are in fornt of the whiteboard,Counting,1,2,<other>,2,<other>
+image42,how many mugs are on the table in front of the wall,Counting,1,<other>,2,2,2
+image42,what color is the wall behind the cable outlets below the whiteboards,Spatial,gray,<other>,pink,black,white
+image42,what color is the whole circle on the whiteboard,Color,green,white,green,white,white
+image42,what is behind the whiteboard on the gray part of the wall,Spatial,electrical_outlet,<other>,<other>,<other>,<other>
+image59,what is on the floor on the left side of the wardrobe door,Spatial,head_phone,<other>,<other>,<other>,<other>
+image59,what are in the wardrobe on the right side of the picture,Spatial,shirts_in_hanger,<other>,<other>,<other>,<other>
+image59,what color is the basketball hoop above the computer chair,Spatial,"red, white",white,black,purple,red
+image63,what is the brown wooden object behind the flat screen in front of the wall,Spatial,dresser,table,carton,<other>,mirror
+image63,what is between the dresser and the desk on the floor,Spatial,cables,<other>,<other>,<other>,<other>
+image63,what color is the desk drawer on the left side of the dresser,Spatial,white,<other>,brown,brown,blue
+image76,what color is the lamp shade on the night stand on the left side of the bed,Spatial,brown,<other>,red,red,red
+image76,what is the largest dark brown object in this picture,Color,blinds,sofa,door,<other>,table
+image76,what is the gray object on the mattress below the blanket,Spatial,pillow,garbage_bin,blanket,<other>,pillow
+image76,what color is the bedhead in this picture,Color,brown,brown,brown,white,blue
+image76,what is on the wall above the night stand,Spatial,picture,<other>,mirror,microwave,picture
+image77,what color is the frame on the wall above the desk,Spatial,black,<other>,purple,white,pink
+image77,what is the red and gray object in front of the mirror and close to the edge of the desk,Spatial,deoderant,<other>,<other>,<other>,<other>
+image77,what is in the corner of the wall on the left sight of the blinds,Spatial,bookshelf,<other>,hockey_stick,<other>,hockey_stick
+image78,what is on the floor on the left side of the desk,Spatial,bicycle,<other>,<other>,<other>,garbage_bin
+image78,how many framed pictures are on the wall,Counting,2,2,2,2,3
+image78,how many drawer knobs are in this picture,Counting,2,3,3,2,4
+image79,what is the smallest brown object in this picture,Color,lamp_shade,<other>,<other>,<other>,jacket
+image79,how many drawers does the night stand have on right side of the bed,Counting,2,2,4,4,4
+image79,what color is the bed sheet below the blanket and pillows,Spatial,gray,white,blue,white,blue
+image79,what is the rectangular shaped object on the night stand on the right side of the bed,Spatial,laptop,<other>,telephone,<other>,telephone
+image84,how many tables are in front of the bookshelf close to the ladder,Counting,1,2,2,2,2
+image84,what are the blue and white objects above the tables on the left side of the picture,Spatial,umbrella,<other>,1,<other>,<other>
+image84,what color are the bookshelves in this picture,Color,brown,brown,brown,purple,blue
+image87,how many ladders are in this picture,Counting,1,1,1,2,1
+image87,what color are the bookshelves,Color,brown,brown,brown,red,blue
+image87,what is the most frequent object in this picture,Superlative,book,<other>,<other>,<other>,door_knob
+image91,what colors are the backpacks in the store,Color,"pink, purple, blue, black",<other>,<other>,<other>,<other>
+image91,what is the red object on the white column,Color,fire_alarm,<other>,<other>,<other>,<other>
+image133,how many tiers does the spice rack have,Counting,3,4,4,4,4
+image133,what is hanging on the wall between the spice rack and the cabinet,Spatial,kichen_towel,<other>,<other>,<other>,<other>
+image133,what color is the cabinet above the sink,Spatial,white,<other>,brown,white,white
+image134,what is the electrical object on the cabinet,Object ID,blender,<other>,<other>,<other>,<other>
+image134,what color is the kitchen towel hanging on the cabinet handle,Color,yellow,white,white,white,red
+image134,what is on the refridgerator door,Object ID,picture,<other>,papers,<other>,door_knob
+image167,how many frames are on the wall,Counting,1,3,3,2,3
+image168,what is on the side table close to the magazines,Spatial,ashtray,<other>,<other>,<other>,<other>
+image168,what is the glass object close to the side table,Spatial,vase,<other>,<other>,<other>,chair
+image171,what is the wooden object in front of the radiator,Spatial,dresser,table,towel,<other>,table
+image171,what is in the top shelf of the book case,Object ID,book,<other>,<other>,<other>,<other>
+image171,what color is the armchair on the right side of the door way,Spatial,brown,<other>,white,white,gray
+image172,what is on the dark brown armchair on the right side of the door way,Spatial,"pillow, backpack",table,vase,<other>,<other>
+image172,what is on the table between the dark brown armchairs,Spatial,"paper, book",<other>,vase,<other>,<other>
+image172,what color is the carpet below the bed,Spatial,green,white,blue,white,blue
+image181,what color is the ironing board on the right side of the picture,Spatial,white,<other>,black,black,white
+image181,what is below the rolled blanket,Spatial,carton,<other>,<other>,<other>,<other>
+image181,what color is the shade of the table lamp close to the bookshelf,Color,white,white,white,white,white
+image183,what is the black rectangular object on the mattress,Color,remote_control,<other>,blanket,<other>,jacket
+image183,how many black objects are on the bed,Counting,3,2,1,2,1
+image187,how many bottles are on the top pf the bookcase,Counting,4,3,2,2,3
+image187,what is below the blue jean,Spatial,"desk, box",<other>,bag,<other>,table
+image187,how many lamps are on in this picture,Counting,1,2,1,2,1
+image192,how many frames are on the wall,Counting,2,3,3,2,3
+image192,what is below the television,Spatial,dresser,<other>,table,<other>,sofa
+image194,what color is the dish washing sponge close to the sink,Color,"green, yellow",white,white,white,white
+image194,what are the wooden objects in this picture,Object ID,"cabinet, cutting_board",<other>,<other>,<other>,<other>
+image194,what color is the dish rack,Color,black,white,white,white,white
+image195,which objects are around the sink,Object ID,"hair_brush, bottle_of_hand_wash_liquid, toothbrush_holder, toothbrush, faucet, faucet_handle",<other>,chair,chair,<other>
+image195,what is reflected in the mirror,Object ID,shower_curtain,<other>,<other>,<other>,<other>
+image198,what is the largest object on the cabinet,Superlative,flask,bed,lamp,<other>,monitor
+image198,what is in the bottom row of the cabinet,Object ID,onion,<other>,sofa,<other>,<other>
+image198,what color is the pitcher close to the bowl,Color,white,white,white,white,white
+image207,how many frames are on the wall of the kitchen,Counting,2,2,2,2,3
+image207,what color is the kitchen towel hanging on the handle of the cabinet,Color,white,white,yellow,white,white
+image207,what is on the top of the bookshelf below the frame,Spatial,box,<other>,photo,<other>,photo
+image207,what is on the top shelf of the bookcase close to the face shape sculpture,Object ID,decorative_candle,<other>,hair_dryer,<other>,<other>
+image210,what color is the chair in front of the desk,Spatial,red,<other>,red,red,red
+image210,what is the gray object close to the white board,Color,curtain,<other>,<other>,<other>,tape_dispenser
+image210,how many layers does the file holder on the desk have,Counting,3,2,4,4,4
+image271,how many chairs are around the conference table in this picture,Counting,5,4,7,4,4
+image271,what colors is the conference table,Color,"brown, black",<other>,<other>,<other>,<other>
+image273,what is the red object in this picture,Color,fire_alarm,<other>,<other>,<other>,<other>
+image273,what colors are the garbage bins close to the wall,Color,"white, blue",<other>,<other>,<other>,<other>
+image280,how many toys are on the bed,Counting,3,2,2,2,2
+image280,what is on the floor and on the right side of the painting,Spatial,toy_box,<other>,<other>,<other>,<other>
+image280,what color is the window shutter,Color,white,white,white,brown,brown
+image285,what is the most colorful object in this picture,Color,rug,<other>,rug,<other>,sofa
+image285,what color is the chair on the carpet,Color,blue,white,blue,black,blue
+image285,what color are the circles in the picture below the whiteboard,Spatial,green,<other>,red,pink,<other>
+image316,what is the round colorful object on the floor,Color,rug,<other>,clock,<other>,floor_mat
+image316,what colors are the notebooks on the blue table,Color,"orange, white",<other>,<other>,<other>,<other>
+image317,how many chairs are around the green table,Counting,6,4,4,4,4
+image317,what colors are the tables with the orange notebooks on them,Color,"yellow, green",<other>,<other>,<other>,<other>
+image325,what is the flower shaped object on the toy sofa,Object ID,pillow,<other>,toy_chair,<other>,pillow
+image325,which object has the circle shaped design,Object ID,rug,<other>,lamp_shade,<other>,jacket
+image334,what color is the water flask on the desk,Color,blue,white,red,red,blue
+image334,how many monitors are off in this picture,Counting,4,3,3,2,1
+image360,what is the red object on the desk,Color,pen_holder,<other>,<other>,<other>,<other>
+image360,what color is the window shutter,Color,white,white,white,blue,brown
+image360,how many frames are on the desk,Counting,1,2,2,2,3
+image361,what is on the brown board on the desk,Color,"paper, picture",<other>,paper,<other>,<other>
+image361,what is in the red mug on the desk,Color,"pen, pencil",<other>,<other>,<other>,<other>
+image384,what is on the desk,Object ID,book,<other>,<other>,<other>,<other>
+image384,what color is the wall behind the leather chair,Spatial,brown,white,black,red,white
+image389,how many white monitors are on the desk,Counting,1,1,1,2,3
+image389,what is on the left side of the desk close to a bunch of paper,Spatial,printer,<other>,<other>,<other>,<other>
+image390,what color is the plastic bag on the desk,Color,"white, red",white,<other>,red,blue
+image390,how many white paper folders are on the desk,Counting,2,2,2,1,2
+image396,how many frames are on the wall,Counting,4,3,3,2,3
+image396,what color are the blinds,Color,white,white,white,white,white
+image396,how many shelves are above the monitor,Counting,2,3,3,3,2
+image414,what is in the corner of the wall close to the garbage bin,Object ID,water_dispenser,<other>,<other>,<other>,lamp
+image414,what color is the door of the garbage bin,Color,black,white,white,blue,blue
+image414,what color are the chair seats around the table,Color,red,brown,brown,chair,brown
+image432,what color is the kitchen counter,Counting,red,brown,brown,<other>,brown
+image432,how many kitchen stools are in front of the kitchen counter,Counting,2,2,2,2,2
+image432,what color is the circle shaped carpet below the stool,Spatial,red,<other>,blue,white,blue
+image434,what is between the two black chairs on the floor,Spatial,ottoman,<other>,<other>,<other>,basket
+image434,which decorative object is in this picture,Object ID,vase,<other>,<other>,<other>,<other>
+image441,what is on the door of the wardrobe,Object ID,mirror,<other>,<other>,<other>,<other>
+image441,what color are the blinds,Color,white,white,white,white,white
+image441,how many pictures are on the wall on the right side of the window,Counting,2,2,3,2,3
+image442,what is on the floor on the left side of the shelf,Spatial,toy_truck,<other>,<other>,<other>,<other>
+image443,what is between the toy truck and the toy shelf,Spatial,doll_house,<other>,<other>,<other>,<other>
+image443,what color is the plastic toy container close to the door way,Color,blue,white,<other>,blue,blue
+image443,how many toy boxes are on the top of the toy shelf,Counting,2,2,1,3,<other>
+image444,how many doll houses are in the room,Counting,3,3,1,2,1
+image444,what color is the stool close to the baby towel,Color,"black, white",white,blue,white,blue
+image444,what color is the door of the doll house in front of the wall behind the armchair,Spatial,"blue, red",<other>,purple,black,white
+image445,what colors are the folding chairs,Color,"green, yellow",<other>,<other>,<other>,<other>
+image445,what is the largest dark blue object in this picture,Color,sofa,table,pen,<other>,table
+image447,how many toy boxes are on the floor,Counting,2,3,6,3,1
+image447,what is the yellow object on the floor on the right side of the toy box,Spatial,chair,<other>,<other>,<other>,<other>
+image462,how many frames are hanging on the wall,Counting,3,3,3,2,3
+image462,what colors are the carpet under the coffee table,Spatial,"black, brown, white, gray, pink",<other>,<other>,<other>,<other>
+image472,how many doors does the bookshelf have,Counting,4,2,2,2,2
+image472,what is the largest wooden object in this picture,Superlative,bookshelf,table,<other>,<other>,<other>
+image508,what color is the bathroom mat on the floor,Color,red,white,red,black,red
+image508,what is the shower door made of,Object ID,glass,<other>,glass,<other>,<other>
+image508,what color is the frame of the window,Color,white,white,blue,brown,blue
+image509,what kind of toothbrush is close to the sink,Object ID,electric_toothbrush,<other>,<other>,<other>,<other>
+image509,what is on the left side of the faucet with black cap,Spatial,bottle_of_listerine,<other>,bottle_of_hand_wash_liquid,<other>,<other>
+image509,how many electric toothbrushes are close to the sink,Counting,3,2,2,2,3
+image510,what are the golden objects below the mirror,Spatial,"faucet, faucet_handle",<other>,<other>,<other>,<other>
+image510,what color is the flower pattern on the glass on the right side of the faucet handle,Spatial,white,<other>,purple,red,<other>
+image511,what is on the left side of the sink,Spatial,"razor, toothpaste",<other>,kitchen_utensils,<other>,kitchen_utensils
+image511,what is the white object on the left side of the toilet,Spatial,bathtub,<other>,garbage_bin,<other>,garbage_bin
+image511,what color is the handwash container on the left side of the faucet,Spatial,brown,<other>,purple,white,blue
+image515,what color is the frame of the mirror close to the wardrobe,Color,white,white,blue,white,pink
+image515,how many pieces does the curtain have,Counting,2,4,4,4,4
+image516,how many lamp shades are in front of the window,Counting,2,2,2,2,2
+image516,what color are the bed sheets,Color,red,white,white,red,white
+image517,what is on the desk close to the bookshelf,Object ID,book,<other>,<other>,<other>,<other>
+image517,what color is the bathrobe on the clothing drying rack,Color,black,white,white,brown,blue
+image523,which electric home appliance is on the right side of the table,Spatial,clothing_iron,<other>,<other>,<other>,chair
+image523,what is the blue object on the left side of the clothing iron,Spatial,ironing_board,<other>,garbage_bin,<other>,table
+image523,what color is the blind above the table,Spatial,white,white,brown,purple,white
+image525,which object has the colorful circle pattern,Color,bed_sheets,white,lamp_shade,<other>,sofa
+image525,how many drawers does the night stand have,Counting,2,4,4,4,4
+image525,what are the most colorful objects in this picture,Color,"map, bed_sheets",<other>,<other>,<other>,<other>
+image526,what colors do the circles of the bed sheet have,Color,"yellow, orange, black, purple",white,<other>,<other>,<other>

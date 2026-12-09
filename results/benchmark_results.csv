@@ -1,0 +1,5 @@
+﻿Model,Accuracy (%),Precision (%),Recall (%),F1-score (%),Spatial (%),Object ID (%),Counting (%),Color (%),Superlative (%)
+Naive Bayes,27.53,21.92,27.53,18.74,17.75,38.0,37.74,29.22,18.58
+SVM (LinearSVC),29.0,25.42,29.0,26.09,18.61,43.07,34.01,31.83,19.47
+Random Forest,26.12,21.68,26.12,19.49,17.52,36.5,33.33,29.91,4.42
+Deep Learning (Cross-Attention),29.86,26.56,29.86,26.55,19.98,45.22,33.33,29.22,21.24
